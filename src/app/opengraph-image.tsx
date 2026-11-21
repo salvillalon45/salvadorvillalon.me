@@ -1,5 +1,5 @@
 import { ImageResponse } from 'next/og'
-import { getFonts, opengraphAlt, opengraphSize } from '~/lib/opengraph'
+import { getFonts, opengraphAlt, opengraphContentType, opengraphSize } from '~/lib/opengraph'
 import OpengraphImage from './_components/OpengraphImage'
 
 export const alt = opengraphAlt;
