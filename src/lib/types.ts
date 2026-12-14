@@ -78,7 +78,8 @@ export enum RoutesValues {
     ABOUT = '/about',
     BLOG = '/blog',
     EXPERIENCE = '/experience',
-    GALLERY = '/gallery'
+    GALLERY = '/gallery',
+    CONTACT = '/contact'
 }
 
 export enum RoutesLabels {
@@ -87,7 +88,8 @@ export enum RoutesLabels {
     ABOUT = 'About',
     BLOG = 'Blog',
     EXPERIENCE = 'Experience',
-    GALLERY = 'Gallery'
+    GALLERY = 'Gallery',
+    CONTACT = 'Contact'
 }
 
 export enum RunTableFilters {

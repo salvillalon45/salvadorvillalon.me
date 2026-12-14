@@ -1,12 +1,18 @@
 import { RoutesLabels, RoutesValues } from "./types";
 
+export const contactEmail = 'salvador.villalon.jr@gmail.com'
+
+// The PDF lives in /public. Replace the file to update the resume.
+export const resumePath = '/resume/salvador_villalon_online_resume.pdf'
+
 export const inAppRoutes = {
     [RoutesLabels.HOME]: RoutesValues.HOME,
+    [RoutesLabels.EXPERIENCE]: RoutesValues.EXPERIENCE,
+    [RoutesLabels.BLOG]: RoutesValues.BLOG,
     [RoutesLabels.NOW]: RoutesValues.NOW,
     [RoutesLabels.ABOUT]: RoutesValues.ABOUT,
-    [RoutesLabels.BLOG]: RoutesValues.BLOG,
-    [RoutesLabels.EXPERIENCE]: RoutesValues.EXPERIENCE,
     [RoutesLabels.GALLERY]: RoutesValues.GALLERY,
+    [RoutesLabels.CONTACT]: RoutesValues.CONTACT,
 }
 
 export const externalRoutes = {
