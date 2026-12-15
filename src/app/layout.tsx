@@ -10,13 +10,12 @@ import PageLayout from "./_components/Layout/PageLayout";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Salvador Villalon – Best Engineer",
+    absolute: "Salvador Villalon – Product-minded Engineer",
     template: "Salvador Villalon – %s",
   },
   description:
-    "I'm a Full - Stack Engineer based in SoCal, that loves to code and " +
-    "build products with a delightful user experience." +
-    "I love working in between product, engineering and developer experience.",
+    "Product-minded engineer who works between product, design and " +
+    "engineering to ship things people enjoy using.",
   metadataBase: new URL("https://salvador-villalon.vercel.app/"),
   openGraph: {
     type: "website",

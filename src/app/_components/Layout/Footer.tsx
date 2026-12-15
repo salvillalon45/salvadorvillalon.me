@@ -3,7 +3,7 @@
 import { History } from 'lucide-react';
 import Wrapper from "../Wrapper";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTrigger, } from "~/app/_components/ui/dialog"
-import { externalRoutesArray } from '~/lib/routes';
+import { externalRoutesArray, resumePath } from '~/lib/routes';
 import { DialogTitle } from '@radix-ui/react-dialog';
 import AnchorLink from '../AnchorLink';
 
@@ -17,6 +17,15 @@ function Footer() {
                     <span>Salvador Villalon © {new Date().getFullYear()}</span>
 
                     <div className="flex items-center">
+                        <a
+                            href={resumePath}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="p-3 text-neutral-500 transition-colors hover:text-neutral-800 dark:hover:text-neutral-300"
+                        >
+                            Résumé
+                        </a>
+
                         <a
                             href="/follow/github"
                             target="_blank"
