@@ -1,7 +1,7 @@
 import { cn } from "~/lib/cn";
 
 interface WrapperProps {
-  children: Array<JSX.Element> | JSX.Element | React.ReactNode;
+  children: Array<React.JSX.Element> | React.JSX.Element | React.ReactNode;
 }
 
 function Wrapper({ children }: WrapperProps) {

@@ -15,16 +15,13 @@ interface SlugProps {
 
 // Generate all possible year/album combinations at build time
 export async function generateStaticParams() {
-    const gallery = fetchGallery()
-
-    return gallery.map(({ year, albums }) => {
-        return albums.map(({ slug }) => {
-            return {
-                year,
-                album: slug
-            }
-        })
-    });
+    const gallery = fetchGallery();
+    return gallery.flatMap(({ year, albums }) =>
+        albums.map(({ slug }) => ({
+            year,
+            album: slug
+        }))
+    );
 }
 
 async function AlbumSlug({ params }: SlugProps) {
